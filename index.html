@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CheckPoint 8 - Documentación de conceptos de JavaScript para principiantes" />
+  <title>CheckPoint 8 | Documentación JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h1>CheckPoint 8</h1>
+      <p>Documentación JavaScript</p>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#introduccion">Introducción</a>
+      <a href="#pregunta1-box">Pregunta 1:</a>
+      <a href="#pregunta2-box">Pregunta 2:</a>
+      <a href="#pregunta3-box">Pregunta 3:</a>
+      <a href="#pregunta4-box">Pregunta 4:</a>
+      <a href="#pregunta5-box">Pregunta 5:</a>
+      <a href="#pregunta6-box">Pregunta 6:</a>
+      <a href="#pregunta7-box">Pregunta 7:</a>
+      <a href="#pregunta8-box">Pregunta 8:</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <section id="introduccion" class="section intro-card">
+      <span class="tag">Checkpoint 8</span>
+      <h2>Documentación de JavaScript para principiantes</h2>
+      <p>
+        En esta documentación se explican conceptos de JavaScript de forma clara,
+        sencilla y con ejemplos pensados para personas que están comenzando en el
+        mundo de la programación.
+      </p>
+      <p>
+        El objetivo es no solo responder la pregunta del checkpoint, sino también
+        crear un material útil, visual y fácil de entender.
+      </p>
+    </section>
+
+    <details class="question-box" id="pregunta1-box">
+      <summary>Pregunta 1: ¿Qué tipo de bucles hay en JavaScript?</summary>
+
+      <section id="pregunta1" class="section inner-section">
+        <h2>¿Qué tipo de bucles hay en JavaScript?</h2>
+        <p>
+          Los bucles en JavaScript se utilizan para repetir un bloque de código
+          varias veces, ya sea mientras se cumpla una condición o recorriendo
+          datos como arrays, strings u objetos.
+        </p>
+        <p>
+          Son fundamentales porque evitan repetir instrucciones manualmente y
+          permiten automatizar tareas dentro de un programa.
+        </p>
+      </section>
+
+      <section id="tipos-bucles" class="section inner-section">
+        <h3>Tipos de bucles en JavaScript</h3>
+
+        <article class="card">
+          <h4>1. for</h4>
+          <p>Se usa cuando sabemos cuántas veces queremos repetir una acción.</p>
+          <pre><code>for (let i = 0; i < 5; i++) {
+  console.log(i);
+}</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>2. while</h4>
+          <p>Ejecuta un bloque de código mientras una condición sea verdadera.</p>
+          <pre><code>let i = 0;
+
+while (i < 5) {
+  console.log(i);
+  i++;
+}</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>3. do...while</h4>
+          <p>Similar a <code>while</code>, pero se ejecuta al menos una vez.</p>
+          <pre><code>let i = 0;
+
+do {
+  console.log(i);
+  i++;
+} while (i < 5);</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>4. for...of</h4>
+          <p>Recorre los valores de elementos iterables, como arrays o strings.</p>
+          <pre><code>const frutas = ["manzana", "pera", "uva"];
+
+for (const fruta of frutas) {
+  console.log(fruta);
+}</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>5. for...in</h4>
+          <p>Recorre las propiedades o claves de un objeto.</p>
+          <pre><code>const usuario = {
+  nombre: "Nabil",
+  edad: 25
+};
+
+for (const clave in usuario) {
+  console.log(clave, usuario[clave]);
+}</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>6. forEach()</h4>
+          <p>Es un método de array que permite ejecutar una función por cada elemento.</p>
+          <pre><code>const numeros = [1, 2, 3];
+
+numeros.forEach((numero) => {
+  console.log(numero);
+});</code></pre>
+        </article>
+      </section>
+
+      <section id="ejemplos" class="section inner-section">
+        <h3>¿Por qué se utilizan los bucles?</h3>
+        <p>
+          Los bucles sirven para recorrer datos, repetir tareas, automatizar
+          procesos y escribir menos código.
+        </p>
+
+        <div class="example-box">
+          <h4>Ejemplo práctico</h4>
+          <p>Sin bucle:</p>
+          <pre><code>console.log("Hola");
+console.log("Hola");
+console.log("Hola");</code></pre>
+
+          <p>Con bucle:</p>
+          <pre><code>for (let i = 0; i < 3; i++) {
+  console.log("Hola");
+}</code></pre>
+        </div>
+      </section>
+
+      <section id="comparacion" class="section inner-section">
+        <h3>Comparación rápida</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Tipo</th>
+                <th>Uso principal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>for</td>
+                <td>Cuando conoces el número de repeticiones</td>
+              </tr>
+              <tr>
+                <td>while</td>
+                <td>Cuando dependes de una condición</td>
+              </tr>
+              <tr>
+                <td>do...while</td>
+                <td>Cuando necesitas ejecutar al menos una vez</td>
+              </tr>
+              <tr>
+                <td>for...of</td>
+                <td>Para recorrer valores de arrays o strings</td>
+              </tr>
+              <tr>
+                <td>for...in</td>
+                <td>Para recorrer propiedades de objetos</td>
+              </tr>
+              <tr>
+                <td>forEach()</td>
+                <td>Para iterar arrays con una función</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="imagen" class="section inner-section">
+        <h3>Imagen explicativa</h3>
+        
+
+        <div class="image-box">
+  <img src="images/image1.png" alt="Tipos de bucles en JavaScript" class="doc-image">
+</div>
+      </section>
+    </details>
+
+    <details class="question-box" id="pregunta2-box">
+      <summary>Pregunta 2: ¿Cuáles son las diferencias entre const, let y var?</summary>
+
+      <section id="pregunta2" class="section inner-section">
+        <h2>¿Cuáles son las diferencias entre <code>const</code>, <code>let</code> y <code>var</code>?</h2>
+        <p>
+          En JavaScript, <code>var</code>, <code>let</code> y <code>const</code> se usan para
+          declarar variables, pero tienen diferencias importantes en:
+        </p>
+
+        <ul>
+          <li>Ámbito (scope)</li>
+          <li>Posibilidad de redeclaración</li>
+          <li>Posibilidad de modificación</li>
+          <li>Inicialización</li>
+          <li>Comportamiento con la elevación (hoisting)</li>
+        </ul>
+      </section>
+
+      <section id="scope" class="section inner-section">
+        <h3>1. Ámbito (Scope)</h3>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Declaración</th>
+                <th>Ámbito</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>var</code></td>
+                <td>Global o de función</td>
+              </tr>
+              <tr>
+                <td><code>let</code></td>
+                <td>Bloque (<code>{}</code>)</td>
+              </tr>
+              <tr>
+                <td><code>const</code></td>
+                <td>Bloque (<code>{}</code>)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          <code>var</code> tiene ámbito global si se declara fuera de una función, o
+          ámbito de función si está dentro de una.
+        </p>
+        <p>
+          <code>let</code> y <code>const</code> tienen ámbito de bloque, es decir, solo
+          existen dentro del <code>{}</code> donde se declaran, por ejemplo, dentro de un
+          <code>if</code>, un <code>for</code> o una función.
+        </p>
+      </section>
+
+      <section id="redeclaracion" class="section inner-section">
+        <h3>2. Redeclaración</h3>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Declaración</th>
+                <th>¿Se puede redeclarar en el mismo ámbito?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>var</code></td>
+                <td>✅ Sí</td>
+              </tr>
+              <tr>
+                <td><code>let</code></td>
+                <td>❌ No</td>
+              </tr>
+              <tr>
+                <td><code>const</code></td>
+                <td>❌ No</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Con <code>var</code> puedes repetir la declaración en el mismo ámbito sin error:</p>
+
+        <pre><code>var nombre = "Nabil";
+var nombre = "Juan"; // No da error</code></pre>
+
+        <p>Con <code>let</code> y <code>const</code> no:</p>
+
+        <pre><code>let edad = 25;
+let edad = 30; // Error: Identifier 'edad' has already been declared</code></pre>
+      </section>
+
+      <section id="modificacion" class="section inner-section">
+        <h3>3. Modificación (reasignación)</h3>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Declaración</th>
+                <th>¿Se puede modificar (reasignar)?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>var</code></td>
+                <td>✅ Sí</td>
+              </tr>
+              <tr>
+                <td><code>let</code></td>
+                <td>✅ Sí</td>
+              </tr>
+              <tr>
+                <td><code>const</code></td>
+                <td>❌ No</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><code>var</code> y <code>let</code> permiten cambiar el valor de la variable:</p>
+
+        <pre><code>let edad = 25;
+edad = 26; // ✅ OK</code></pre>
+
+        <p><code>const</code> no permite reasignar:</p>
+
+        <pre><code>const edad = 25;
+edad = 26; // ❌ Error: Assignment to constant variable</code></pre>
+
+        <p>
+          Nota importante: con <code>const</code>, si el valor es un objeto o un array,
+          puedes modificar su contenido, pero no reasignar la variable.
+        </p>
+
+        <pre><code>const usuario = { nombre: "Nabil" };
+usuario.nombre = "Juan"; // ✅ OK
+
+usuario = { nombre: "Pedro" }; // ❌ Error</code></pre>
+      </section>
+
+      <section id="inicializacion" class="section inner-section">
+        <h3>4. Inicialización</h3>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Declaración</th>
+                <th>¿Se puede declarar sin inicializar?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>var</code></td>
+                <td>✅ Sí</td>
+              </tr>
+              <tr>
+                <td><code>let</code></td>
+                <td>✅ Sí</td>
+              </tr>
+              <tr>
+                <td><code>const</code></td>
+                <td>❌ No</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><code>var</code> y <code>let</code> pueden declararse sin valor inicial:</p>
+
+        <pre><code>var nombre;
+let edad;</code></pre>
+
+        <p><code>const</code> debe inicializarse al momento de declararse:</p>
+
+        <pre><code>const edad;      // ❌ Error
+const edad = 25; // ✅ OK</code></pre>
+      </section>
+
+      <section id="hoisting" class="section inner-section">
+        <h3>5. Hoisting (elevación) y estado inicial</h3>
+
+        <p>
+          Todas las declaraciones se elevan al inicio de su ámbito, pero su comportamiento
+          inicial es diferente.
+        </p>
+
+        <article class="card">
+          <h4><code>var</code></h4>
+          <p>
+            Se eleva y se inicializa automáticamente con <code>undefined</code>. Puedes
+            acceder a la variable antes de la declaración y tendrá ese valor inicial.
+          </p>
+
+          <pre><code>console.log(nombre); // undefined
+var nombre = "Nabil";</code></pre>
+        </article>
+
+        <article class="card">
+          <h4><code>let</code> y <code>const</code></h4>
+          <p>
+            Se elevan, pero no se inicializan. Si intentas acceder antes de la declaración,
+            entras en la zona muerta temporal y aparece un error.
+          </p>
+
+          <pre><code>console.log(edad); // ❌ ReferenceError
+let edad = 25;</code></pre>
+
+          <pre><code>console.log(nombre); // ❌ ReferenceError
+const nombre = "Nabil";</code></pre>
+        </article>
+      </section>
+
+      <section id="resumen" class="section inner-section">
+        <h3>6. Resumen rápido</h3>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Característica</th>
+                <th><code>var</code></th>
+                <th><code>let</code></th>
+                <th><code>const</code></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ámbito</td>
+                <td>Global / función</td>
+                <td>Bloque</td>
+                <td>Bloque</td>
+              </tr>
+              <tr>
+                <td>Se puede redeclarar</td>
+                <td>✅ Sí</td>
+                <td>❌ No</td>
+                <td>❌ No</td>
+              </tr>
+              <tr>
+                <td>Se puede modificar</td>
+                <td>✅ Sí</td>
+                <td>✅ Sí</td>
+                <td>❌ No (reasignar)</td>
+              </tr>
+              <tr>
+                <td>Inicialización obligatoria</td>
+                <td>❌ No</td>
+                <td>❌ No</td>
+                <td>✅ Sí</td>
+              </tr>
+              <tr>
+                <td>Se declara sin valor</td>
+                <td>✅ Sí</td>
+                <td>✅ Sí</td>
+                <td>❌ No</td>
+              </tr>
+              <tr>
+                <td>Hoisting inicial</td>
+                <td><code>undefined</code></td>
+                <td>No inicializado</td>
+                <td>No inicializado</td>
+              </tr>
+              <tr>
+                <td>Error antes de declarar</td>
+                <td>No (<code>undefined</code>)</td>
+                <td>✅ ReferenceError</td>
+                <td>✅ ReferenceError</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="cual-usar" class="section inner-section">
+        <h3>¿Cuál usar?</h3>
+
+        <article class="example-box">
+          <ul>
+            <li>Usa <code>const</code> por defecto cuando el valor no va a cambiar.</li>
+            <li>Usa <code>let</code> cuando el valor va a cambiar.</li>
+            <li>Evita <code>var</code> en código moderno, porque es más propenso a errores y no tiene ámbito de bloque.
+            </li>
+          </ul>
+        </article>
+      </section>
+      <section id="imagen-pregunta2" class="section inner-section">
+        <h3>Imagen explicativa</h3>
+        
+
+        <div class="image-box">
+  <img src="images/image2.jpg" alt="Tipos de bucles en JavaScript" class="doc-image">
+</div>
+      </section>
+    </details>
+
+    <details class="question-box" id="pregunta3-box">
+      <summary>Pregunta 3: ¿Qué es una función de flecha?</summary>
+
+      <section id="pregunta3" class="section inner-section">
+        <h2>¿Qué es una función de flecha?</h2>
+        <p>
+          Una <strong>función de flecha</strong> (<em>arrow function</em>) es una forma más
+          corta y concisa de escribir funciones en JavaScript, introducida en
+          <strong>ECMAScript 6 (ES6)</strong>.
+        </p>
+        <p>
+          Se caracteriza por usar el operador <code>=></code> (llamado “flecha gorda”) y
+          permite omitir la palabra reservada <code>function</code>.
+        </p>
+
+        <pre><code>// Función normal
+function sumar(a, b) {
+  return a + b;
+}
+
+// Función de flecha equivalente
+const sumar = (a, b) => a + b;</code></pre>
+      </section>
+
+      <section id="sintaxis" class="section inner-section">
+        <h3>1. Sintaxis básica</h3>
+
+        <p>La forma general es:</p>
+
+        <pre><code>(arg1, arg2, ..., argN) => expresión</code></pre>
+
+        <p>
+          Esto crea una función que acepta los parámetros <code>arg1..argN</code>,
+          evalúa la <code>expresión</code> del lado derecho y devuelve su resultado.
+        </p>
+
+        <article class="card">
+          <h4>Con un solo argumento</h4>
+          <p>Si solo hay un argumento, se pueden omitir los paréntesis:</p>
+
+          <pre><code>const cuadrado = n => n * n;
+
+console.log(cuadrado(5)); // 25</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>Sin argumentos</h4>
+          <p>Si no hay argumentos, se usan paréntesis vacíos:</p>
+
+          <pre><code>const saludar = () => "Hola, bienvenido!";
+
+console.log(saludar()); // "Hola, bienvenido!"</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>Con múltiples líneas</h4>
+          <p>
+            Si la función tiene más de una línea, se usan llaves y se necesita un
+            <code>return</code> explícito:
+          </p>
+
+          <pre><code>const sumarTres = (a, b, c) => {
+  const total = a + b + c;
+  return total;
+};
+
+console.log(sumarTres(1, 2, 3)); // 6</code></pre>
+        </article>
+      </section>
+
+      <section id="variantes" class="section inner-section">
+        <h3>2. Variantes de funciones flecha</h3>
+
+        <article class="card">
+          <h4>1. Sin llaves (una sola línea)</h4>
+          <p>
+            El lado derecho es una expresión: la función la evalúa y devuelve el resultado
+            automáticamente.
+          </p>
+
+          <pre><code>const multiplicar = (a, b) => a * b;
+
+console.log(multiplicar(3, 4)); // 12</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>2. Con llaves (múltiples líneas)</h4>
+          <p>
+            Las llaves permiten escribir varias declaraciones, pero se necesita un
+            <code>return</code> explícito.
+          </p>
+
+          <pre><code>const calcular = (x, y) => {
+  const suma = x + y;
+  const diferencia = x - y;
+  return suma * diferencia;
+};
+
+console.log(calcular(5, 3)); // 16</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>3. Con objeto como retorno</h4>
+          <p>
+            Si quieres devolver un objeto directamente, debes envolverlo en paréntesis:
+          </p>
+
+          <pre><code>const crearUsuario = (nombre, edad) => ({
+  nombre,
+  edad
+});
+
+console.log(crearUsuario("Nabil", 25));
+// { nombre: "Nabil", edad: 25 }</code></pre>
+
+          <p>
+            Sin los paréntesis, las llaves se interpretan como el cuerpo de la función,
+            no como un objeto.
+          </p>
+        </article>
+      </section>
+
+      <section id="diferencias" class="section inner-section">
+        <h3>3. Diferencias entre función normal y función flecha</h3>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Característica</th>
+                <th>Función normal</th>
+                <th>Función flecha</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Palabra clave</td>
+                <td><code>function</code></td>
+                <td><code>=></code></td>
+              </tr>
+              <tr>
+                <td>Sintaxis</td>
+                <td>Más larga</td>
+                <td>Más corta y compacta</td>
+              </tr>
+              <tr>
+                <td><code>return</code></td>
+                <td>Explícito</td>
+                <td>Implícito en una línea</td>
+              </tr>
+              <tr>
+                <td><code>this</code></td>
+                <td>Tiene su propio <code>this</code></td>
+                <td>Hereda <code>this</code> del contexto exterior</td>
+              </tr>
+              <tr>
+                <td><code>arguments</code></td>
+                <td>Disponible</td>
+                <td>No disponible</td>
+              </tr>
+              <tr>
+                <td>Constructor</td>
+                <td>Se puede usar con <code>new</code></td>
+                <td>No se puede usar con <code>new</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="this" class="section inner-section">
+        <h3>4. El problema de <code>this</code></h3>
+
+        <p>
+          La diferencia más importante entre funciones normales y funciones flecha es el
+          comportamiento de <code>this</code>.
+        </p>
+
+        <article class="card">
+          <h4>Función normal: tiene su propio <code>this</code></h4>
+          <p>
+            En una función normal, <code>this</code> se determina por cómo se llama la función.
+          </p>
+
+          <pre><code>const persona = {
+  nombre: "Nabil",
+  edad: 25,
+  esperar: function() {
+    setTimeout(function() {
+      console.log(this.nombre); // ❌ undefined
+    }, 1000);
+  }
+};
+
+persona.esperar();</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>Función flecha: hereda <code>this</code></h4>
+          <p>
+            En una función flecha, <code>this</code> se toma del contexto que la contiene.
+          </p>
+
+          <pre><code>const persona = {
+  nombre: "Nabil",
+  edad: 25,
+  esperar: function() {
+    setTimeout(() => {
+      console.log(this.nombre); // ✅ "Nabil"
+    }, 1000);
+  }
+};
+
+persona.esperar();</code></pre>
+        </article>
+
+        <p>
+          Las funciones flecha son útiles cuando necesitas mantener el contexto de
+          <code>this</code> del exterior, como en callbacks o en métodos de objetos.
+        </p>
+      </section>
+
+      <section id="limitaciones" class="section inner-section">
+        <h3>5. Limitaciones de las funciones flecha</h3>
+
+        <article class="card">
+          <h4>1. No tienen su propio <code>this</code></h4>
+          <p>
+            No puedes usar funciones flecha como métodos de objetos que necesitan su propio
+            <code>this</code>.
+          </p>
+
+          <pre><code>const co = {
+  marca: "Toyota",
+  mostrar: () => {
+    console.log(this.marca); // ❌ undefined
+  }
+};
+
+co.mostrar();</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>2. No tienen <code>arguments</code></h4>
+          <p>
+            No puedes usar la variable <code>arguments</code> dentro de una función flecha.
+          </p>
+
+          <pre><code>function sumaNormal() {
+  let total = 0;
+  for (let i = 0; i < arguments.length; i++) {
+    total += arguments[i];
+  }
+  return total;
+}
+
+// En función flecha no puedes usar arguments:
+const sumaFlecha = () => {
+  // arguments; // ❌ Error: arguments no está definido
+};</code></pre>
+        </article>
+
+        <article class="card">
+          <h4>3. No se pueden usar como constructores</h4>
+          <p>
+            Las funciones flecha no se pueden llamar con <code>new</code>.
+          </p>
+
+          <pre><code>const Persona = (nombre) => {
+  this.nombre = nombre;
+};
+
+const p = new Persona("Nabil"); // ❌ Error</code></pre>
+        </article>
+      </section>
+
+      <section id="cuando-usar" class="section inner-section">
+        <h3>6. ¿Cuándo usar funciones flecha?</h3>
+
+        <article class="example-box">
+          <h4>✅ Úsalas cuando:</h4>
+          <ul>
+            <li>La función es corta y de una sola línea.</li>
+            <li>Necesitas mantener el contexto de <code>this</code> del exterior (callbacks, métodos).</li>
+            <li>Escribes funciones callback para métodos de array como <code>map</code>, <code>filter</code>,
+              <code>reduce</code>.
+            </li>
+          </ul>
+
+          <pre><code>const numeros = [1, 2, 3, 4];
+
+const cuadrados = numeros.map(n => n * n);
+console.log(cuadrados); // [1, 4, 9, 16]
+
+const mayoresDeDos = numeros.filter(n => n > 2);
+console.log(mayoresDeDos); // [3, 4]</code></pre>
+        </article>
+
+        <article class="example-box">
+          <h4>❌ Evítalas cuando:</h4>
+          <ul>
+            <li>La función es compleja y tiene muchas líneas.</li>
+            <li>Necesitas tu propio <code>this</code> (métodos de objetos).</li>
+            <li>Necesitas usar <code>arguments</code>.</li>
+            <li>Quieres usar la función como constructor con <code>new</code>.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="resumen-p3" class="section inner-section">
+        <h3>7. Resumen rápido</h3>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Característica</th>
+                <th>Explicación</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sintaxis</td>
+                <td>Usa <code>(args) => expresión</code></td>
+              </tr>
+              <tr>
+                <td>Return</td>
+                <td>Implícito en una línea, explícito con llaves</td>
+              </tr>
+              <tr>
+                <td><code>this</code></td>
+                <td>Hereda del contexto exterior</td>
+              </tr>
+              <tr>
+                <td><code>arguments</code></td>
+                <td>No disponible</td>
+              </tr>
+              <tr>
+                <td>Constructor</td>
+                <td>No se puede usar con <code>new</code></td>
+              </tr>
+              <tr>
+                <td>Uso ideal</td>
+                <td>Funciones cortas, callbacks, <code>map</code>, <code>filter</code>, <code>reduce</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+<div class="image-box">
+  <img src="images/image3.jpg" alt="Tipos de bucles en JavaScript" class="doc-image">
+</div>
+     
+      </section>
+    </details>
+    <details class="question-box" id="pregunta4-box">
+  <summary>Pregunta 4: ¿Qué es la desestructuración de variables?</summary>
+
+  <section id="pregunta4" class="section inner-section">
+    <h2>¿Qué es la desestructuración de variables?</h2>
+    <p>
+      La <strong>desestructuración</strong> (o <em>destructuring</em>) es una característica de
+      JavaScript que permite extraer valores de arrays o propiedades de objetos
+      y asignarlos directamente a variables individuales.
+    </p>
+    <p>
+      Gracias a esta sintaxis, podemos escribir código más limpio, corto y fácil
+      de leer, especialmente cuando trabajamos con estructuras de datos más complejas.
+    </p>
+  </section>
+
+  <section id="desestructuracion-arrays" class="section inner-section">
+    <h3>1. Desestructuración de arrays</h3>
+    <p>
+      Permite extraer valores de un array y guardarlos en variables usando su posición.
+    </p>
+
+    <article class="card">
+      <h4>Sintaxis básica</h4>
+      <pre><code>const numeros = [10, 20, 30];
+
+const [a, b, c] = numeros;
+
+console.log(a); // 10
+console.log(b); // 20
+console.log(c); // 30</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Omitir elementos</h4>
+      <pre><code>const colores = ["rojo", "verde", "azul"];
+
+const [primero, , tercero] = colores;
+
+console.log(primero); // "rojo"
+console.log(tercero); // "azul"</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Valores por defecto</h4>
+      <pre><code>const numeros = [1];
+
+const [x, y = 100] = numeros;
+
+console.log(x); // 1
+console.log(y); // 100</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Operador rest</h4>
+      <pre><code>const frutas = ["manzana", "pera", "uva", "kiwi"];
+
+const [primera, segunda, ...resto] = frutas;
+
+console.log(primera); // "manzana"
+console.log(segunda); // "pera"
+console.log(resto);   // ["uva", "kiwi"]</code></pre>
+    </article>
+  </section>
+
+  <section id="desestructuracion-objetos" class="section inner-section">
+    <h3>2. Desestructuración de objetos</h3>
+    <p>
+      Permite extraer propiedades de un objeto y guardarlas en variables usando el nombre
+      de cada propiedad.
+    </p>
+
+    <article class="card">
+      <h4>Sintaxis básica</h4>
+      <pre><code>const usuario = {
+  nombre: "Nabil",
+  edad: 25
+};
+
+const { nombre, edad } = usuario;
+
+console.log(nombre); // "Nabil"
+console.log(edad);   // 25</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Cambiar el nombre de la variable</h4>
+      <pre><code>const usuario = {
+  nombre: "Nabil",
+  edad: 25
+};
+
+const { nombre: usuarioNombre, edad: usuarioEdad } = usuario;
+
+console.log(usuarioNombre); // "Nabil"
+console.log(usuarioEdad);   // 25</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Valores por defecto</h4>
+      <pre><code>const usuario = {
+  nombre: "Nabil"
+};
+
+const { nombre, edad = 18 } = usuario;
+
+console.log(nombre); // "Nabil"
+console.log(edad);   // 18</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Operador rest en objetos</h4>
+      <pre><code>const usuario = {
+  nombre: "Nabil",
+  edad: 25,
+  pais: "España"
+};
+
+const { nombre, ...resto } = usuario;
+
+console.log(nombre); // "Nabil"
+console.log(resto);  // { edad: 25, pais: "España" }</code></pre>
+    </article>
+  </section>
+
+  <section id="desestructuracion-anidada" class="section inner-section">
+    <h3>3. Desestructuración anidada</h3>
+    <p>
+      También se puede usar con estructuras más complejas, como objetos dentro de objetos
+      o arrays dentro de objetos.
+    </p>
+
+    <article class="card">
+      <h4>Ejemplo con objeto anidado</h4>
+      <pre><code>const persona = {
+  nombre: "Nabil",
+  direccion: {
+    ciudad: "Barcelona",
+    codigoPostal: 8001
+  }
+};
+
+const {
+  nombre,
+  direccion: { ciudad, codigoPostal }
+} = persona;
+
+console.log(nombre);       // "Nabil"
+console.log(ciudad);       // "Barcelona"
+console.log(codigoPostal); // 8001</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Ejemplo combinando objeto y array</h4>
+      <pre><code>const libro = {
+  titulo: "JavaScript desde cero",
+  autores: ["Ana", "Luis"],
+  anio: 2024
+};
+
+const {
+  titulo,
+  autores: [autor1, autor2],
+  anio
+} = libro;
+
+console.log(titulo); // "JavaScript desde cero"
+console.log(autor1); // "Ana"
+console.log(autor2); // "Luis"
+console.log(anio);   // 2024</code></pre>
+    </article>
+  </section>
+
+  <section id="ventajas-desestructuracion" class="section inner-section">
+    <h3>4. Ventajas de la desestructuración</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Ventaja</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Código más limpio</td>
+            <td>Reduce la cantidad de líneas necesarias para extraer valores.</td>
+          </tr>
+          <tr>
+            <td>Mayor legibilidad</td>
+            <td>Hace que el código sea más fácil de entender.</td>
+          </tr>
+          <tr>
+            <td>Asignación rápida</td>
+            <td>Permite guardar varios datos en variables en una sola línea.</td>
+          </tr>
+          <tr>
+            <td>Muy útil con objetos y arrays</td>
+            <td>Se usa mucho cuando se trabaja con APIs, funciones y estructuras complejas.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="cuando-usar-desestructuracion" class="section inner-section">
+    <h3>5. ¿Cuándo usarla?</h3>
+
+    <article class="example-box">
+      <h4>✅ Úsala cuando:</h4>
+      <ul>
+        <li>Necesitas extraer varias propiedades de un objeto.</li>
+        <li>Trabajas con arrays y quieres acceder rápidamente a sus valores.</li>
+        <li>Quieres que tu código sea más limpio y legible.</li>
+        <li>Recibes datos de una API o de funciones que devuelven objetos.</li>
+      </ul>
+    </article>
+
+    <article class="example-box">
+      <h4>❌ Evítala cuando:</h4>
+      <ul>
+        <li>La estructura es demasiado simple y no aporta claridad.</li>
+        <li>La sintaxis puede confundir más que ayudar en un ejemplo muy básico.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="resumen-p4" class="section inner-section">
+    <h3>6. Resumen rápido</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sintaxis</td>
+            <td>Usa <code>[]</code> para arrays y <code>{}</code> para objetos.</td>
+          </tr>
+          <tr>
+            <td>Objetivo</td>
+            <td>Extraer valores o propiedades y asignarlos a variables.</td>
+          </tr>
+          <tr>
+            <td>Ventaja principal</td>
+            <td>Hace el código más corto, limpio y legible.</td>
+          </tr>
+          <tr>
+            <td>Valores por defecto</td>
+            <td>Permite asignar valores si algún dato no existe.</td>
+          </tr>
+          <tr>
+            <td>Uso habitual</td>
+            <td>Objetos, arrays, funciones, APIs y código moderno en JavaScript.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="image-box">
+  <img src="images/image4.jpg" alt="Tipos de bucles en JavaScript" class="doc-image">
+</div>
+  
+  </section>
+</details>
+<details class="question-box" id="pregunta5-box">
+  <summary>Pregunta 5: ¿Qué hace el operador de extensión en JS?</summary>
+
+  <section id="pregunta5" class="section inner-section">
+    <h2>¿Qué hace el operador de extensión en JavaScript?</h2>
+    <p>
+      El <strong>operador de extensión</strong> (<em>spread operator</em>), representado por
+      tres puntos (<code>...</code>), permite expandir o extraer elementos de un iterable
+      (como arrays, objetos o strings) de forma rápida y sencilla.
+    </p>
+    <p>
+      Gracias a este operador, podemos copiar, combinar o transformar arrays y objetos
+      sin necesidad de usar métodos tradicionales como <code>concat()</code>, <code>join()</code>
+      o bucles.
+    </p>
+  </section>
+
+  <section id="sintaxis-spread" class="section inner-section">
+    <h3>1. Sintaxis básica</h3>
+    <p>
+      El operador se representa con tres puntos seguidos: <code>...</code>
+    </p>
+
+    <article class="card">
+      <h4>Con arrays</h4>
+      <pre><code>const numeros = [1, 2, 3];
+const nuevos = [...numeros, 4, 5];
+
+console.log(nuevos); // [1, 2, 3, 4, 5]</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Con objetos</h4>
+      <pre><code>const persona = { nombre: "Nabil", edad: 25 };
+const completa = { ...persona, pais: "España" };
+
+console.log(completa); 
+// { nombre: "Nabil", edad: 25, pais: "España" }</code></pre>
+    </article>
+  </section>
+
+  <section id="usos-spread" class="section inner-section">
+    <h3>2. Usos principales del spread operator</h3>
+
+    <article class="card">
+      <h4>Copiar un array</h4>
+      <pre><code>const original = [1, 2, 3];
+const copia = [...original];
+
+console.log(copia); // [1, 2, 3]
+
+// Si modificamos la copia, no afecta al original
+copia.push(4);
+console.log(original); // [1, 2, 3]
+console.log(copia);    // [1, 2, 3, 4]</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Copiar un objeto</h4>
+      <pre><code>const original = { nombre: "Nabil", edad: 25 };
+const copia = { ...original };
+
+console.log(copia); // { nombre: "Nabil", edad: 25 }
+
+// Si modificamos la copia, no afecta al original
+copia.edad = 26;
+console.log(original.edad); // 25
+console.log(copia.edad);    // 26</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Combinar arrays</h4>
+      <pre><code>const array1 = [1, 2, 3];
+const array2 = [4, 5, 6];
+
+const combinado = [...array1, ...array2];
+
+console.log(combinado); // [1, 2, 3, 4, 5, 6]</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Combinar objetos</h4>
+      <pre><code>const obj1 = { nombre: "Nabil", edad: 25 };
+const obj2 = { pais: "España", idioma: "es" };
+
+const combinado = { ...obj1, ...obj2 };
+
+console.log(combinado);
+// { nombre: "Nabil", edad: 25, pais: "España", idioma: "es" }</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Añadir elementos a un array</h4>
+      <pre><code>const numeros = [1, 2, 3];
+const nuevos = [...numeros, 4, 5, 6];
+
+console.log(nuevos); // [1, 2, 3, 4, 5, 6]</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Convertir un string en array</h4>
+      <pre><code>const texto = "Hola";
+const letras = [...texto];
+
+console.log(letras); // ["H", "o", "l", "a"]</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Pasar argumentos a una función</h4>
+      <pre><code>function sumar(a, b, c) {
+  return a + b + c;
+}
+
+const numeros = [1, 2, 3];
+const resultado = sumar(...numeros);
+
+console.log(resultado); // 6</code></pre>
+    </article>
+  </section>
+
+  <section id="diferencia-rest" class="section inner-section">
+    <h3>3. Diferencia entre spread y rest</h3>
+
+    <article class="card">
+      <h4>Operador spread (extension)</h4>
+      <p>
+        Se usa para <strong>expandir</strong> elementos de un iterable.
+      </p>
+      <pre><code>const array1 = [1, 2];
+const array2 = [...array1, 3, 4]; // expands array1</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Operador rest (resto)</h4>
+      <p>
+        Se usa para <strong>agrupar</strong> elementos en una estructura.
+      </p>
+      <pre><code>const [first, second, ...resto] = [1, 2, 3, 4, 5];
+console.log(resto); // [3, 4, 5]</code></pre>
+    </article>
+  </section>
+
+  <section id="ventajas-spread" class="section inner-section">
+    <h3>4. Ventajas del operador spread</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Ventaja</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Código más limpio</td>
+            <td>Reduce la cantidad de líneas necesarias para copiar o combinar arrays y objetos.</td>
+          </tr>
+          <tr>
+            <td>Facilidad de uso</td>
+            <td>Es muy sencillo entender y aplicar.</td>
+          </tr>
+          <tr>
+            <td>Creación de copias independientes</td>
+            <td>Permite crear copias superficiales sin afectar al original.</td>
+          </tr>
+          <tr>
+            <td>Amplio uso moderno</td>
+            <td>Se usa mucho en código moderno, React, y con funciones.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="cuando-usar-spread" class="section inner-section">
+    <h3>5. ¿Cuándo usarlo?</h3>
+
+    <article class="example-box">
+      <h4>✅ Úsalo cuando:</h4>
+      <ul>
+        <li>Quieres copiar un array o objeto sin modificar el original.</li>
+        <li>Necesitas combinar arrays o objetos.</li>
+        <li>Quieres añadir elementos a un array de forma sencilla.</li>
+        <li>Pasas argumentos a una función usando un array.</li>
+        <li>Conviertes un string en un array de caracteres.</li>
+      </ul>
+    </article>
+
+    <article class="example-box">
+      <h4>❌ Evítalo cuando:</h4>
+      <ul>
+        <li>La estructura es muy simple y no vale la pena usarlo.</li>
+        <li>Necesitas copias profundas de objetos con arrays anidados (no hace copia profunda).</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="resumen-p5" class="section inner-section">
+    <h3>6. Resumen rápido</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sintaxis</td>
+            <td>Usa <code>...</code> (tres puntos).</td>
+          </tr>
+          <tr>
+            <td>Objetivo</td>
+            <td>Expandir elementos de arrays, objetos o strings.</td>
+          </tr>
+          <tr>
+            <td>Ventaja principal</td>
+            <td>Hace el código más limpio y fácil de escribir.</td>
+          </tr>
+          <tr>
+            <td>Uso habitual</td>
+            <td>Copiar, combinar arrays/objetos, pasar argumentos a funciones.</td>
+          </tr>
+          <tr>
+            <td>Version</td>
+            <td>Introducido en ES6 (2015).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="imagen-pregunta5" class="section inner-section">
+    <section id="imagen" class="section inner-section">
+        <h3>Imagen explicativa</h3>
+        
+        <div class="image-box">
+  <img src="images/image5.jpg" alt="Tipos de bucles en JavaScript" class="doc-image">
+</div>
+      </section>
+  </section>
+</details>
+<details class="question-box" id="pregunta6-box">
+  <summary>Pregunta 6: ¿Qué es la programación orientada a objetos?</summary>
+
+  <section id="pregunta6" class="section inner-section">
+    <h2>¿Qué es la programación orientada a objetos (POO)?</h2>
+    <p>
+      La <strong>programación orientada a objetos</strong> (<em>POO</em>, o <em>OOP</em> en inglés) es
+      un paradigma de programación que organiza el código en <strong>objetos</strong>, que son bloques
+      que contienen datos y comportamientos.
+    </p>
+    <p>
+      En lugar de escribir código lineal o centrado en funciones, la POO estructura el programa
+      en <strong>clases y objetos reutilizables</strong> que representan entidades del mundo real.
+    </p>
+  </section>
+
+  <section id="que-es-objeto" class="section inner-section">
+    <h3>1. ¿Qué es un objeto?</h3>
+    <p>
+      Un <strong>objeto</strong> es una entidad que tiene:
+    </p>
+    <ul>
+      <li><strong>Propiedades (atributos):</strong> datos que describen el objeto.</li>
+      <li><strong>Métodos (comportamientos):</strong> funciones que el objeto puede ejecutar.</li>
+    </ul>
+
+    <article class="card">
+      <h4>Ejemplo de objeto</h4>
+      <p>Imagina un objeto <code>Persona</code>:</p>
+      <pre><code>const persona = {
+  nombre: "Nabil",
+  edad: 25,
+  pais: "España",
+
+  saludar: function() {
+    console.log("Hola, soy " + this.nombre);
+  }
+};
+
+persona.saludar(); // "Hola, soy Nabil"</code></pre>
+    </article>
+  </section>
+
+  <section id="que-es-clase" class="section inner-section">
+    <h3>2. ¿Qué es una clase?</h3>
+    <p>
+      Una <strong>clase</strong> es el <strong>molde o plantilla</strong> que define cómo se
+      crean los objetos.
+    </p>
+    <p>
+      De una clase puedes crear muchos objetos diferentes con sus propios valores.
+    </p>
+
+    <article class="card">
+      <h4>Ejemplo de clase en JavaScript</h4>
+      <pre><code>class Persona {
+  constructor(nombre, edad, pais) {
+    this.nombre = nombre;
+    this.edad = edad;
+    this.pais = pais;
+  }
+
+  saludar() {
+    console.log("Hola, soy " + this.nombre);
+  }
+}
+
+const persona1 = new Persona("Nabil", 25, "España");
+const persona2 = new Persona("Luis", 30, "México");
+
+persona1.saludar(); // "Hola, soy Nabil"
+persona2.saludar(); // "Hola, soy Luis"</code></pre>
+    </article>
+  </section>
+
+  <section id="pilares-poo" class="section inner-section">
+    <h3>3. Los 4 pilares de la POO</h3>
+
+    <article class="card">
+      <h4>1. Abstracción</h4>
+      <p>
+        Es la capacidad de representar algo del mundo real como un objeto en el código,
+        simplificando lo que es necesario.
+      </p>
+      <pre><code>// Abstracción de un "Coche"
+class Coche {
+  constructor(marca, modelo) {
+    this.marca = marca;
+    this.modelo = modelo;
+  }
+
+  arrancar() {
+    console.log("El coche " + this.marca + " está arrancando");
+  }
+}</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>2. Clases</h4>
+      <p>
+        Son las plantillas que definen cómo se crean los objetos.
+      </p>
+      <pre><code>// Clase "Producto"
+class Producto {
+  constructor(nombre, precio) {
+    this.nombre = nombre;
+    this.precio = precio;
+  }
+}</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>3. Herencia</h4>
+      <p>
+        Permite que una clase derive de otra y tome sus propiedades y métodos.
+      </p>
+      <pre><code>class Animal {
+  constructor(nombre) {
+    this.nombre = nombre;
+  }
+
+  comer() {
+    console.log(this.nombre + " está comiendo");
+  }
+}
+
+class Perro extends Animal {
+  constructor(nombre, raza) {
+    super(nombre);
+    this.raza = raza;
+  }
+
+  ladrar() {
+    console.log(this.nombre + " está ladrando");
+  }
+}
+
+const perro = new Perro("Toby", "Pastor");
+perro.comer();  // "Toby está comiendo"
+perro.ladrar(); // "Toby está ladrando"</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>4. Polimorfismo</h4>
+      <p>
+        Permite que diferentes objetos respondan de manera distinta al mismo método.
+      </p>
+      <pre><code>class Gato extends Animal {
+  constructor(nombre) {
+    super(nombre);
+  }
+
+  comer() {
+    console.log(this.nombre + " está comiendo patatas");
+  }
+}
+
+const gato = new Gato("Michi");
+gato.comer(); // "Michi está comiendo patatas"
+// El perro comía normal, el gato comió patatas → polimorfismo</code></pre>
+    </article>
+  </section>
+
+  <section id="ventajas-poo" class="section inner-section">
+    <h3>4. Ventajas de la POO</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Ventaja</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Código reutilizable</td>
+            <td>Las clases permiten crear muchos objetos sin repetir código.</td>
+          </tr>
+          <tr>
+            <td>Más organizado</td>
+            <td>El código se estructura en objetos con datos y funciones separadas.</td>
+          </tr>
+          <tr>
+            <td>Mantenimiento fácil</td>
+            <td>Cambios en una clase afectan a todos los objetos creados de ella.</td>
+          </tr>
+          <tr>
+            <td>Reduce errores</td>
+            <td>Única fuente de lógica en la clase, no en múltiples funciones repetidas.</td>
+          </tr>
+          <tr>
+            <td>Escalable</td>
+            <td>Permite crecer el programa añadiendo nuevas clases y objetos.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="cuando-usar-poo" class="section inner-section">
+    <h3>5. ¿Cuándo usar POO?</h3>
+
+    <article class="example-box">
+      <h4>✅ Úsala cuando:</h4>
+      <ul>
+        <li>El programa es grande y complejo.</li>
+        <li>Quieres código reutilizable y organizado.</li>
+        <li>Necesitas representar entidades del mundo real (usuarios, productos, coches, etc.).</li>
+        <li>El proyecto va a crecer y necesita evolucionar.</li>
+      </ul>
+    </article>
+
+    <article class="example-box">
+      <h4>❌ Evítala cuando:</h4>
+      <ul>
+        <li>El programa es muy pequeño y simple.</li>
+        <li>No necesitas reutilizar código ni crear múltiples objetos similares.</li>
+        <li>La lógica es muy sencilla y no aporta estructura extra.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="resumen-p6" class="section inner-section">
+    <h3>6. Resumen rápido</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>POO</td>
+            <td>Programación Orientada a Objetos (OOP en inglés).</td>
+          </tr>
+          <tr>
+            <td>Objeto</td>
+            <td>Unidad con datos (atributos) y comportamientos (métodos).</td>
+          </tr>
+          <tr>
+            <td>Clase</td>
+            <td>Plantilla para crear objetos.</td>
+          </tr>
+          <tr>
+            <td>Pilares</td>
+            <td>Abstracción, Clases, Herencia, Polimorfismo.</td>
+          </tr>
+          <tr>
+            <td>Ventaja principal</td>
+            <td>Código reutilizable, organizado, mantenible y escalable.</td>
+          </tr>
+          <tr>
+            <td>Uso ideal</td>
+            <td>Programas grandes, complejos y que van a crecer.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="imagen-pregunta6" class="section inner-section">
+    <h3>Imagen explicativa</h3>
+        
+        <div class="image-box">
+  <img src="images/image6.jpg" alt="Tipos de bucles en JavaScript" class="doc-image">
+</div>
+  </section>
+</details>
+<details class="question-box" id="pregunta7-box">
+  <summary>Pregunta 7: ¿Qué es una promesa en JS?</summary>
+
+  <section id="pregunta7" class="section inner-section">
+    <h2>¿Qué es una promesa en JavaScript?</h2>
+    <p>
+      Una <strong>promesa</strong> en JavaScript es un objeto que representa el resultado
+      futuro de una operación asíncrona. Puede completarse correctamente o fallar más adelante.
+    </p>
+    <p>
+      Se usa mucho cuando trabajamos con tareas que tardan un poco en terminar, como pedir datos
+      a un servidor, leer un archivo o esperar una respuesta de una API.
+    </p>
+  </section>
+
+  <section id="estados-promesa" class="section inner-section">
+    <h3>1. Estados de una promesa</h3>
+    <p>
+      Una promesa puede estar en tres estados:
+    </p>
+
+    <ul>
+      <li><strong>Pendiente:</strong> todavía no ha terminado.</li>
+      <li><strong>Resuelta:</strong> la operación se completó correctamente.</li>
+      <li><strong>Rechazada:</strong> la operación falló.</li>
+    </ul>
+
+    <article class="card">
+      <h4>Ejemplo simple</h4>
+      <pre><code>const miPromesa = new Promise((resolve, reject) => {
+  const exito = true;
+
+  if (exito) {
+    resolve("Todo salió bien");
+  } else {
+    reject("Hubo un error");
+  }
+});</code></pre>
+    </article>
+  </section>
+
+  <section id="usar-promesas" class="section inner-section">
+    <h3>2. ¿Cómo se usan?</h3>
+    <p>
+      Para trabajar con una promesa se usan principalmente los métodos
+      <code>then()</code>, <code>catch()</code> y <code>finally()</code>.
+    </p>
+
+    <article class="card">
+      <h4><code>then()</code></h4>
+      <p>Se ejecuta cuando la promesa se resuelve correctamente.</p>
+      <pre><code>miPromesa.then((mensaje) => {
+  console.log(mensaje);
+});</code></pre>
+    </article>
+
+    <article class="card">
+      <h4><code>catch()</code></h4>
+      <p>Se ejecuta cuando la promesa es rechazada o falla.</p>
+      <pre><code>miPromesa.catch((error) => {
+  console.log(error);
+});</code></pre>
+    </article>
+
+    <article class="card">
+      <h4><code>finally()</code></h4>
+      <p>Se ejecuta al final, tanto si la promesa se cumple como si falla.</p>
+      <pre><code>miPromesa.finally(() => {
+  console.log("Proceso terminado");
+});</code></pre>
+    </article>
+  </section>
+
+  <section id="ejemplo-promesa" class="section inner-section">
+    <h3>3. Ejemplo completo</h3>
+
+    <article class="card">
+      <pre><code>const promesa = new Promise((resolve, reject) => {
+  const tareaTerminada = true;
+
+  if (tareaTerminada) {
+    resolve("La tarea se completó correctamente");
+  } else {
+    reject("La tarea falló");
+  }
+});
+
+promesa
+  .then((mensaje) => {
+    console.log(mensaje);
+  })
+  .catch((error) => {
+    console.log(error);
+  })
+  .finally(() => {
+    console.log("Fin del proceso");
+  });</code></pre>
+    </article>
+  </section>
+
+  <section id="ventajas-promesas" class="section inner-section">
+    <h3>4. Ventajas de las promesas</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Ventaja</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Código más claro</td>
+            <td>Facilitan leer y entender operaciones asíncronas.</td>
+          </tr>
+          <tr>
+            <td>Mejor manejo de errores</td>
+            <td><code>catch()</code> permite controlar fallos de forma más limpia.</td>
+          </tr>
+          <tr>
+            <td>Encadenamiento</td>
+            <td>Se pueden unir varias operaciones con <code>then()</code>.</td>
+          </tr>
+          <tr>
+            <td>Más modernas</td>
+            <td>Son una base importante para trabajar con <code>async/await</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="cuando-usar-promesas" class="section inner-section">
+    <h3>5. ¿Cuándo usar promesas?</h3>
+
+    <article class="example-box">
+      <h4>✅ Úsalas cuando:</h4>
+      <ul>
+        <li>Vas a trabajar con peticiones a una API.</li>
+        <li>Necesitas esperar resultados de una operación que tarda un tiempo.</li>
+        <li>Quieres manejar errores de forma ordenada.</li>
+        <li>Vas a encadenar varias tareas asíncronas.</li>
+      </ul>
+    </article>
+
+    <article class="example-box">
+      <h4>❌ Evítalas cuando:</h4>
+      <ul>
+        <li>La operación es totalmente síncrona y no necesita espera.</li>
+        <li>El caso es tan simple que no hace falta usar asincronía.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="resumen-p7" class="section inner-section">
+    <h3>6. Resumen rápido</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Qué es</td>
+            <td>Un objeto que representa el resultado futuro de una operación asíncrona.</td>
+          </tr>
+          <tr>
+            <td>Estados</td>
+            <td>Pendiente, resuelta y rechazada.</td>
+          </tr>
+          <tr>
+            <td>Métodos principales</td>
+            <td><code>then()</code>, <code>catch()</code> y <code>finally()</code>.</td>
+          </tr>
+          <tr>
+            <td>Uso ideal</td>
+            <td>Peticiones a APIs, tareas asíncronas y manejo de errores.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="imagen-pregunta7" class="section inner-section">
+  <h3>Imagen explicativa</h3>
+        
+        <div class="image-box">
+  <img src="images/image7.jpg" alt="Tipos de bucles en JavaScript" class="doc-image">
+</div>
+  </section>
+</details>
+<details class="question-box" id="pregunta8-box">
+  <summary>Pregunta 8: ¿Qué hacen async y await por nosotros?</summary>
+
+  <section id="pregunta8" class="section inner-section">
+    <h2>¿Qué hacen async y await por nosotros?</h2>
+    <p>
+      <strong>async</strong> y <strong>await</strong> son palabras clave en JavaScript que nos permiten
+      escribir código asíncrono de forma más sencilla, clara y similar al código síncrono.
+    </p>
+    <p>
+      Internamente trabajan con promesas, pero su sintaxis es mucho más limpia que usar
+      <code>then()</code> y <code>catch()</code> de forma encadenada.
+    </p>
+  </section>
+
+  <section id="que-es-async" class="section inner-section">
+    <h3>1. ¿Qué es async?</h3>
+    <p>
+      La palabra clave <code>async</code> se usa para declarar una <strong>función asíncrona</strong>.
+    </p>
+    <ul>
+      <li>Una función marcada con <code>async</code> siempre devuelve una promesa.</li>
+      <li>Si la función retorna un valor, la promesa se resuelve con ese valor.</li>
+      <li>Si la función lanza una excepción, la promesa se rechaza con esa excepción.</li>
+    </ul>
+
+    <article class="card">
+      <pre><code>async function obtenerDatos() {
+  return "Datos obtenidos";
+}
+
+obtenerDatos().then((resultado) => {
+  console.log(resultado); // "Datos obtenidos"
+});</code></pre>
+    </article>
+  </section>
+
+  <section id="que-es-await" class="section inner-section">
+    <h3>2. ¿Qué es await?</h3>
+    <p>
+      La palabra clave <code>await</code> se usa dentro de una función <code>async</code>
+      para esperar que una promesa se resuelva o se rechace.
+    </p>
+    <ul>
+      <li>Detiene la ejecución de la función <code>async</code> hasta que la promesa termina.</li>
+      <li>Retorna el valor resuelto de la promesa.</li>
+      <li>Solo puede usarse dentro de una función <code>async</code>.</li>
+    </ul>
+
+    <article class="card">
+      <pre><code>async function obtenerDatos() {
+  const respuesta = await fetch("https://api.example.com/datos");
+  const datos = await respuesta.json();
+
+  return datos;
+}</code></pre>
+    </article>
+  </section>
+
+  <section id="ejemplo-async-await" class="section inner-section">
+    <h3>3. Ejemplo completo con async/await</h3>
+
+    <article class="card">
+      <pre><code>async function obtenerUsuario() {
+  try {
+    const respuesta = await fetch("https://jsonplaceholder.typicode.com/users/1");
+    const usuario = await respuesta.json();
+
+    console.log("Usuario:", usuario);
+  } catch (error) {
+    console.log("Error al obtener el usuario:", error);
+  }
+}
+
+obtenerUsuario();</code></pre>
+    </article>
+
+    <article class="card">
+      <h4>Versión equivalente con promesas (sin async/await)</h4>
+      <pre><code>function obtenerUsuario() {
+  fetch("https://jsonplaceholder.typicode.com/users/1")
+    .then(respuesta => respuesta.json())
+    .then(usuario => {
+      console.log("Usuario:", usuario);
+    })
+    .catch(error => {
+      console.log("Error al obtener el usuario:", error);
+    });
+}
+
+obtenerUsuario();</code></pre>
+    </article>
+  </section>
+
+  <section id="ventajas-async-await" class="section inner-section">
+    <h3>4. Ventajas de async/await</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Ventaja</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sintaxis más limpia</td>
+            <td>El código se ve más sencillo y fácil de leer.</td>
+          </tr>
+          <tr>
+            <td>Código secuencial</td>
+            <td>Se escribe como código síncrono, no hay que encadenar <code>then()</code>.</td>
+          </tr>
+          <tr>
+            <td>Manejo de errores más sencillo</td>
+            <td>Usa <code>try/catch</code> en lugar de solo <code>catch()</code>.</td>
+          </tr>
+          <tr>
+            <td>Menos confusión</td>
+            <td>Evita el "callback hell" y las promesas muy encadenadas.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="cuando-usar-async-await" class="section inner-section">
+    <h3>5. ¿Cuándo usar async/await?</h3>
+
+    <article class="example-box">
+      <h4>✅ Úsalo cuando:</h4>
+      <ul>
+        <li>Vas a trabajar con peticiones a una API (<code>fetch</code>).</li>
+        <li>Necesitas esperar el resultado de una operación asíncrona.</li>
+        <li>Quieres escribir código más limpio y fácil de entender.</li>
+        <li>Vas a encadenar varias operaciones asíncronas.</li>
+      </ul>
+    </article>
+
+    <article class="example-box">
+      <h4>❌ Evítalo cuando:</h4>
+      <ul>
+        <li>La operación es totalmente síncrona.</li>
+        <li>El caso es tan simple que no hace falta usar asincronía.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="resumen-p8" class="section inner-section">
+    <h3>6. Resumen rápido</h3>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>Explicación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>async</code></td>
+            <td>Marcar una función como asíncrona (siempre devuelve una promesa).</td>
+          </tr>
+          <tr>
+            <td><code>await</code></td>
+            <td>Esperar que una promesa se resuelva dentro de una función <code>async</code>.</td>
+          </tr>
+          <tr>
+            <td>Funcionan con</td>
+            <td>Promesas (internamente es syntactic sugar para promesas).</td>
+          </tr>
+          <tr>
+            <td>Uso ideal</td>
+            <td>Peticiones a APIs, tareas asíncronas y código más limpio.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="imagen-pregunta8" class="section inner-section">
+    <h3>Imagen explicativa</h3>
+        
+        <div class="image-box">
+  <img src="images/image8.jpg" alt="Tipos de bucles en JavaScript" class="doc-image">
+</div>
+  </section>
+</details>
+  </main>
+  <script>
+  // Cuando se hace clic en un enlace del menú lateral
+  document.querySelectorAll('.sidebar-nav a').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      // Evita el salto automático por defecto
+      event.preventDefault();
+
+      const targetId = link.getAttribute('href');    // por ej. "#pregunta1-box"
+      const targetDetails = document.querySelector(targetId);
+
+      if (!targetDetails) return;
+
+      // Cerrar todos los <details>
+      document.querySelectorAll('.question-box').forEach((box) => {
+        box.open = false;
+      });
+
+      // Abrir solo el que corresponde al enlace pulsado
+      targetDetails.open = true;
+
+      // Hacer scroll suave hasta esa pregunta
+      targetDetails.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+</body>
+
+</html>
